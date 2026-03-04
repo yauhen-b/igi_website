@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeCraft Solutions | IT-компания</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                <span class="logo-text">CodeCraft</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Главный экран -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-badge">IT-аутсорсинг и разработка</div>
+            <h1 class="hero-title">Создаем <span class="gradient-text">цифровые решения</span> для вашего бизнеса</h1>
+            <p class="hero-subtitle">Разработка ПО, мобильных приложений, веб-сервисов и IT-консалтинг. Превращаем идеи в работающий код.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Обсудить проект</a>
+                <a href="#projects" class="btn btn-outline">Наши работы</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">5+</span>
+                    <span class="stat-label">лет опыта</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">проектов</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">специалистов</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">98%</span>
+                    <span class="stat-label">клиентов рекомендуют</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-shape"></div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наши <span class="gradient-text">услуги</span></h2>
+                <p>Мы предлагаем полный цикл разработки и сопровождения IT-продуктов</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Веб-разработка</h3>
+                    <p>Создание сайтов, порталов и веб-приложений любой сложности на современных технологиях.</p>
+                    <ul class="service-features">
+                        <li>React, Vue, Angular</li>
+                        <li>Node.js, Python, PHP</li>
+                        <li>Адаптивный дизайн</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Мобильные приложения</h3>
+                    <p>Разработка нативных и кроссплатформенных мобильных приложений для iOS и Android.</p>
+                    <ul class="service-features">
+                        <li>Swift, Kotlin</li>
+                        <li>React Native, Flutter</li>
+                        <li>App Store и Google Play</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Облачные решения</h3>
+                    <p>Проектирование и внедрение облачной инфраструктуры, миграция в облако.</p>
+                    <ul class="service-features">
+                        <li>AWS, Azure, GCP</li>
+                        <li>Docker, Kubernetes</li>
+                        <li>Serverless архитектура</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>IT-консалтинг</h3>
+                    <p>Экспертная оценка проектов, аудит кода, оптимизация бизнес-процессов.</p>
+                    <ul class="service-features">
+                        <li>Технический аудит</li>
+                        <li>Выбор стека технологий</li>
+                        <li>Управление проектами</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-image">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80" alt="Команда разработчиков">
+                </div>
+                <div class="experience-badge">
+                    <span class="exp-years">5+</span>
+                    <span class="exp-text">лет на рынке IT</span>
+                </div>
+            </div>
+            <div class="about-content">
+                <div class="section-header left">
+                    <h2>О <span class="gradient-text">компании</span></h2>
+                </div>
+                <p class="about-text">CodeCraft Solutions — команда профессионалов, объединенных страстью к созданию качественного программного обеспечения. Мы помогаем бизнесу расти, автоматизируя процессы и создавая цифровые продукты, которые любят пользователи.</p>
+                <div class="about-features">
+                    <div class="about-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Индивидуальный подход к каждому проекту</span>
+                    </div>
+                    <div class="about-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Прозрачная отчетность и соблюдение сроков</span>
+                    </div>
+                    <div class="about-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Современные технологии и best practices</span>
+                    </div>
+                    <div class="about-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Постпроектная поддержка и развитие</span>
+                    </div>
+                </div>
+                <div class="about-team">
+                    <div class="team-avatars">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Team member">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Team member">
+                        <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Team member">
+                        <img src="https://randomuser.me/api/portraits/women/63.jpg" alt="Team member">
+                        <span>+11</span>
+                    </div>
+                    <p>Наша дружная команда</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Проекты -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наши <span class="gradient-text">проекты</span></h2>
+                <p>Реализованные проекты в различных сферах бизнеса</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1115&q=80" alt="FinTech проект">
+                    </div>
+                    <div class="project-info">
+                        <h3>FinTech платформа</h3>
+                        <p>Разработка онлайн-банка для крупного финансового холдинга</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80" alt="Медицинское приложение">
+                    </div>
+                    <div class="project-info">
+                        <h3>MediCare App</h3>
+                        <p>Мобильное приложение для записи к врачам и телемедицины</p>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Firebase</span>
+                            <span>AI</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1562577309-4932fdd64cd1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1074&q=80" alt="E-commerce">
+                    </div>
+                    <div class="project-info">
+                        <h3>Retail Platform</h3>
+                        <p>Маркетплейс для продажи товаров ручной работы</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>Django</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="projects-more">
+                <a href="#" class="btn btn-outline">Смотреть все проекты <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <div class="section-header left">
+                    <h2>Свяжитесь <span class="gradient-text">с нами</span></h2>
+                    <p>Обсудим ваш проект и предложим лучшие решения</p>
+                </div>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Офис</h4>
+                            <p>г. Москва, ул. Тверская, д. 15, офис 401</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@codecraft.ru</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+7 (495) 123-45-67</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Режим работы</h4>
+                            <p>Пн-Пт: 10:00 - 19:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="#" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <h3>Оставьте заявку</h3>
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Телефон">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" placeholder="Опишите ваш проект" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Отправить сообщение</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-about">
+                <div class="logo">
+                    <span class="logo-icon">&lt;/&gt;</span>
+                    <span class="logo-text">CodeCraft</span>
+                </div>
+                <p>Создаем качественное ПО для бизнеса и жизни. Инновации, надежность, профессионализм.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Компания</h4>
+                <ul>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#projects">Проекты</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Услуги</h4>
+                <ul>
+                    <li><a href="#">Веб-разработка</a></li>
+                    <li><a href="#">Мобильные приложения</a></li>
+                    <li><a href="#">Облачные решения</a></li>
+                    <li><a href="#">IT-консалтинг</a></li>
+                </ul>
+            </div>
+            <div class="footer-subscribe">
+                <h4>Новости</h4>
+                <p>Подпишитесь на наши новости и статьи</p>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Ваш email">
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 CodeCraft Solutions. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
